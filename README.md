@@ -1,5 +1,12 @@
-# Web a11y practical task
+# Лабораторна робота № 7. Покращення доступності вебсторінок
 
-The task is taken
-from [Introduction to Web Accessibility WCAG 2.1](https://www.udemy.com/course/introduction-to-web-accessibility-wcag21/?referralCode=05B73E4177FADAD9930A)
+У цій роботі я доопрацював дві сторінки навчального магазину ACME Fashion House.
 
+- У `main.html` додав посилання для переходу до основного вмісту, упорядкував заголовки та виправив описи зображень і назви посилань.
+- У `form.html` пов’язав підписи з полями, позначив обов’язкові поля та об’єднав варіанти доставки в одну групу.
+
+Щоб переглянути результат, завантаж проєкт і відкрий `main.html` або `form.html` у браузері.
+
+## Джерело завдання
+
+За основу взято [навчальний проєкт викладача](https://gitlab.com/kipz_tov/a11y-practical-task). В оригінальному README вказано курс [Introduction to Web Accessibility WCAG 2.1](https://www.udemy.com/course/introduction-to-web-accessibility-wcag21/).
